@@ -1,0 +1,40 @@
+# Tarkov Hideout Planner
+
+> Tarkov Hideout Planner is a free, open-source desktop app for Windows, macOS and Linux that shows which hideout upgrades you can build now, merges everything the next levels need into one shopping list, ranks crafts by profit per hour and answers keep or sell for any item.
+
+Tarkov Hideout Planner is a planner for the Escape from Tarkov hideout. You set your station levels once; the main screen then shows every station with the state of its next level: ready, short (with the number of missing things), building or locked. Station pages list each requirement with what you have and what the missing items cost. The Shopping list merges every next level's requirements, with the cheapest price and the station each item would finish, sorted so the first rows finish a station for the least money. The Crafts screen ranks the crafts your levels allow by profit per hour, per craft or overnight at current prices. Keep or sell gives one answer for any item, counting hideout needs, open quests (optionally from Tarkov Quest Guide) and what you own.
+
+It never touches the game: no memory, files, network traffic or input. Station requirements, crafts, barters and prices come from the community API at tarkov.dev.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 / 11, macOS 12+ (Apple Silicon and Intel), Linux (AppImage, .deb)
+- Modes: PvP and PvE
+- Data: tarkov.dev (requirements, crafts, barters, prices; refreshed every 10 minutes, cached offline); station levels entered by the player
+- Version: 1.0.0
+- Not affiliated with or endorsed by Battlestate Games. Escape from Tarkov is a trademark of Battlestate Games Limited. Not affiliated with tarkov.dev.
+
+## Features
+
+- Station grid: ready, short, building, locked
+- Station pages with requirements, cost to finish and unlocks
+- Shopping list sorted by cheapest finish; Everything to max mode
+- Crafts by profit per hour, per craft or overnight; craft timers
+- Keep or sell for any item
+- JSON and CSV export, new-season reset
+
+## Common questions
+
+- What should I upgrade first in the Tarkov hideout? — The upgrades you can finish for the least money that unlock other stations; the Shopping list is sorted that way.
+- Which items should I keep for the Tarkov hideout? — Everything the next levels need; Keep or sell gives a direct answer for any item.
+- What is the most profitable craft in Tarkov? — It depends on current prices and your station levels; the Crafts screen ranks them by profit per hour.
+- Does it read my hideout from the game? — No; you set station levels once and mark upgrades as built.
+- Does it work for Tarkov PvE? — Yes; pick PvE in Settings.
+
+## Links
+
+- [README](https://github.com/RamInvestigatorTeach/tarkov-hideout-planner#readme): full description, screens, FAQ
+- [Download](https://github.com/RamInvestigatorTeach/tarkov-hideout-planner/releases/latest): Windows installer, macOS DMG, Linux AppImage, SHA-256 checksums
+- [Changelog](https://github.com/RamInvestigatorTeach/tarkov-hideout-planner/blob/main/CHANGELOG.md)
