@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">Tarkov Hideout Planner logo</title>
+  <rect width="256" height="256" rx="56" fill="#ffb21e"/>
+  <path d="M74 70v94a16 16 0 0 0 16 16h76a16 16 0 0 0 16-16V70" fill="none" stroke="#211500" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M110 122h36" stroke="#211500" stroke-width="22" stroke-linecap="round"/>
+</svg>
