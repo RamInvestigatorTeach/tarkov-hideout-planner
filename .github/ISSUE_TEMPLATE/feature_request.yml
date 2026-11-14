@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Tarkov Hideout Planner
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I want to see how long the Bitcoin Farm takes to pay back with 10 graphics cards…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? If it depends on game data, say where the data comes from.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea works from data the player enters and tarkov.dev data, without touching the game
+          required: true
+        - label: The idea does not trade on the flea market or automate anything in the game
+          required: true

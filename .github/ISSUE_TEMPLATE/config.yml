@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and votes
+    url: https://github.com/RamInvestigatorTeach/tarkov-hideout-planner/discussions/categories/ideas
+    about: Suggest and upvote features.
+  - name: Security vulnerability
+    url: https://github.com/RamInvestigatorTeach/tarkov-hideout-planner/security/advisories/new
+    about: Please report security issues privately.
