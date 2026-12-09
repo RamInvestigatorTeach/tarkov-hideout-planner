@@ -31,7 +31,6 @@ npm run tauri dev
 - **Profit and price logic**: say how fees, barters and trader prices are counted, with one worked example in the PR description.
 - **Requirements**: station and craft data come from tarkov.dev; fix them there and add a local override here only while the fix is pending, with the game version.
 - **Keep or sell**: every number in the answer must have a visible reason (station, quest, count).
-- **UI** changes follow `design/DESIGN.md`: Saira and Saira Condensed, Martian Mono for numbers, graphite surfaces with one amber accent `#ffb21e`, 8–10 px radii, 1 px borders, no gradients, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
 - No new network requests without discussion. Automatic requests are only game data and prices from tarkov.dev and the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 
