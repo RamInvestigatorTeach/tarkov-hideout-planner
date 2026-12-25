@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.2.8 — 25 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shopping list merges crafts correctly
+- Keep-or-sell accounts for barter costs
+
 ## 1.2.7 — 24 December 2026
 
 A maintenance release.
