@@ -84,6 +84,15 @@ A maintenance release.
 [1.2.2]: https://github.com/RamInvestigatorTeach/tarkov-hideout-planner/releases/tag/v1.2.2
 
 
+## 1.2.12 — 29 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shopping list merges crafts correctly
+- Keep-or-sell accounts for barter costs
+
 ## 1.2.11 — 28 December 2026
 
 A maintenance release.
